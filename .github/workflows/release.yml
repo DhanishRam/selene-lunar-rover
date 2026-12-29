@@ -1,0 +1,37 @@
+name: SELENE release downloads
+
+on:
+  release:
+    types: [published]
+
+permissions: {}
+
+jobs:
+  downloads:
+    if: startsWith(github.event.release.tag_name, 'v5.0.') && !github.event.release.prerelease
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Check the replay and package the tagged source
+        run: |
+          node tools/replay5_check.js
+          python3 packageReleases.py
+          cmp docs/selene5.html dist/SELENE-v5.0-replay.html
+          (cd dist && sha256sum --check SELENE-v5.0.zip.sha256)
+      - name: Attach verified downloads to this release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" \
+            dist/SELENE-v5.0-replay.html \
+            documentation/selene5-short.mp4 \
+            documentation/SELENE5-report.pdf \
+            dist/SELENE-v5.0.zip \
+            dist/SELENE-v5.0.zip.sha256

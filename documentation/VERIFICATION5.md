@@ -4,6 +4,10 @@ This record separates simulated arrivals, refused launches and protective stops.
 
 [Run instructions](INSTALL5.md) · [Report](SELENE5-report.pdf) · [Experiment design](PROTOCOL5.md) · [Source and licence status](LUNAR5.md) · [Technical walkthrough](INTERVIEW5.md)
 
+## GitHub Actions
+
+The [first hosted build](https://github.com/DhanishRam/selene-lunar-rover/actions/runs/52536881542) passed 77 MATLAB smoke checks, five C++ tests, 63 Python tests and four baseline tests. The [Jazzy job](https://github.com/DhanishRam/selene-lunar-rover/actions/runs/52536881654) built both node types and exercised six cases over live ROS 2 middleware on seed 5100. They covered a nominal drive, a lost command, delayed data, IMU loss, a bad scan and low battery. These checks exercise software on a simulated vehicle. The physical models and larger experiments below have separate run records.
+
 ## Results at a glance
 
 Each row has its own denominator. The same maps, noise seeds, message paths and recorded observations appear in multiple comparisons. Summing the rows would overstate the evidence.

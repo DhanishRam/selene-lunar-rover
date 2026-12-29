@@ -1,8 +1,10 @@
 # SELENE 5.0 · Lunar rover autonomy
 
+[![MATLAB and portable checks](https://github.com/DhanishRam/selene-lunar-rover/actions/workflows/matlab.yml/badge.svg?branch=main)](https://github.com/DhanishRam/selene-lunar-rover/actions/workflows/matlab.yml) [![ROS 2 Jazzy tests](https://github.com/DhanishRam/selene-lunar-rover/actions/workflows/ros5.yml/badge.svg?branch=main)](https://github.com/DhanishRam/selene-lunar-rover/actions/workflows/ros5.yml)
+
 A six-wheel rover simulation that uses NASA lunar elevation data to decide **whether to launch, when to brake and how to replan**. MATLAB and Simulink run the vehicle models. A ROS 2 companion tests command handling, and a C++17 detector estimates wheel spin from sensor measurements.
 
-[**Watch the 60-second demo**](documentation/selene5-short.mp4) · [**Read the report**](documentation/SELENE5-report.pdf) · [Run the simulation](#run-the-simulation) · [Inspect the evidence](documentation/VERIFICATION5.md)
+[**Watch the 60-second demo**](documentation/selene5-short.mp4) · [**Download the replay**](https://github.com/DhanishRam/selene-lunar-rover/releases/download/v5.0.0/SELENE-v5.0-replay.html) · [**Read the report**](documentation/SELENE5-report.pdf) · [Run the simulation](#run-the-simulation) · [Inspect the evidence](documentation/VERIFICATION5.md)
 
 ![SELENE's six-wheel suspension crossing synthetic bumps, with measured simulated wheel loads, body roll and support margin at twice recorded speed](documentation/suspension.gif)
 
@@ -29,7 +31,7 @@ runSelene5()
 
 Select **Connecting Ridge → window 13 → obstacle → Launch**. At 13.65 simulated seconds the rover brakes for a new obstruction. Follow the revised path in the overhead view. Switch to window 1 to see a refused launch. [Installation and toolbox requirements](documentation/INSTALL5.md).
 
-**Without MATLAB**, download the [standalone replay](docs/selene5.html) using GitHub’s *Download raw file* control and open it locally. The player includes three cameras and all 821 samples of a separate 41.05-second turning exercise. No server is required.
+**Without MATLAB**, [download the HTML replay](https://github.com/DhanishRam/selene-lunar-rover/releases/download/v5.0.0/SELENE-v5.0-replay.html) and open it in a browser. The same [file](docs/selene5.html) is in the source archive. The player includes three cameras and all 821 samples of a separate 41.05-second turning exercise. No server is required.
 
 ![MATLAB Mission Control showing the simulated obstacle response on Connecting Ridge](documentation/mission-control.png)
 
