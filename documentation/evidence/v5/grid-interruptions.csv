@@ -1,0 +1,2 @@
+id,site,tile,seed,loss,tick,phase,reason,completeBefore,disposition
+34,Site01,20,502,1,30,firstAttempt,Local grid transport timed out,33,retrySameAssignment

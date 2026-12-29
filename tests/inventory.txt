@@ -1,0 +1,88 @@
+Reference dimensions and schema
+North-up cell registration
+Duplicate cell rejection
+Missing cell rejection
+Penalty validation
+Blocked endpoint rejection
+Seed replay
+Landscape variation
+Slope classification
+Footprint inflation
+Shortest distance
+Weighted route length
+Optimal entry cost
+Cardinal adjacency
+Dijkstra equivalence
+Start equals goal
+Partial wall detour
+Complete wall and zero command
+Swept shortcut rejection
+Turn energy
+Stationary pose
+Straight motion
+Constant arc
+In-place rotation
+Wheel saturation
+Acceleration limits
+Braking
+Asymmetric slip
+Contact between samples
+Simulink reference agreement
+Idle consumption
+Turn power
+Terrain resistance
+Battery depletion
+Reserve threshold
+Encoder overread
+Gyro bias
+Dropout timing
+Noise stream isolation
+Observed input boundary
+Initial state
+Clean position fixes
+Angle wrapping
+Analytic derivatives
+Covariance symmetry
+Positive semidefinite covariance
+Dropout uncertainty
+Innovation rejection
+Landmark reacquisition
+Estimator replay equivalence
+Slip slowdown
+Gyro drift override
+Landmark loss stop
+Two fixes before restart
+Unexpected obstruction
+No feasible route
+Low charge
+Combined faults
+Retry bound
+Emergency brake priority
+Dashboard start
+Pause
+Single tick
+Reset
+Manual fault
+Logged replay
+Truth overlay
+Uncertainty display
+Event ordering
+Headless integration
+Unique keys
+Independent maps
+Matched noise
+Interrupted resume
+Duplicate prevention
+Inclusive success thresholds
+Timeout
+Collision precedence
+Estimator scoring
+Rebuild from records
+ML map isolation
+Causal features
+Hidden labels excluded
+Missing observations
+Tree prediction parity
+Missing-model fallback
+Shared detector interface
+Paired scenario coverage

@@ -1,0 +1,20 @@
+{
+  "model": "reduced six-contact simulator",
+  "drives": 60,
+  "staticChecksSeparate": true,
+  "python": "3.13.5",
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "cpuSeconds": 2.766637,
+  "wallSeconds": 2.7665073729804135,
+  "massProperties": {
+    "massKg": 27.200000000000003,
+    "cgXm": -0.0014705882352941168,
+    "cgYm": 6.122553444624024e-18,
+    "cgZm": 0.2831372549019631,
+    "yawInertiaKgM2": 2.248721656470588
+  },
+  "staticTipDeg": 45.686026839193936,
+  "parked": 55,
+  "peakProcessRSSBytes": 21413888
+}

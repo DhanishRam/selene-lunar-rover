@@ -1,0 +1,16 @@
+# Keep MATLAB data, Simulink diagrams and App Designer packages byte-exact.
+*.mat binary
+*.slx binary
+*.mlapp binary
+*.png binary
+*.mp4 binary
+*.m text eol=lf
+*.md text eol=lf
+
+*.pdf binary
+*.f32 binary
+*.db3 binary
+
+*.gif binary
+documentation/evidence/** linguist-generated=true
+portable/fixtures/** linguist-generated=true

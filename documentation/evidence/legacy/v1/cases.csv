@@ -1,0 +1,16 @@
+scenario,method,reason,brakeTime,terminalTime,minGap,endRadSec,restarts,pass
+wall,A,no route,17.75,18.25,1.17108571451411,0,0,1
+wall,B,no route,17.8,18.35,1.13209513554439,0,0,1
+wall,C,no route,18.6,19.15,1.13234898550759,0,0,1
+battery,A,energy reserve,5,5.5,1.21,0,0,1
+battery,B,energy reserve,5,5.5,1.21,0,0,1
+battery,C,energy reserve,5,5.5,1.21,0,0,1
+blackout,A,landmarks lost,8.25,8.75,1.18945788765968,0,0,1
+blackout,B,landmarks lost,8.25,8.75,1.10084567316792,0,0,1
+blackout,C,fix timeout,8.25,17.25,1.12151540985395,0,0,1
+drift,A,gyro disagreement,5.35,5.85,1.21,0,0,1
+drift,B,gyro disagreement,5.35,5.85,1.21,0,0,1
+drift,C,gyro disagreement,5.35,5.7,1.21,0,0,1
+compound,A,landmarks lost,8.25,8.75,1.18946774811602,0,0,1
+compound,B,landmarks lost,8.25,8.75,1.10093143055888,0,0,1
+compound,C,fix timeout,8.25,17.25,1.12151540985395,0,0,1

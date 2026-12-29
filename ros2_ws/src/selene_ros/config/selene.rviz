@@ -1,0 +1,50 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 12; 22; 34
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Traversal cost
+      Enabled: true
+      Topic:
+        Value: /selene/terrain_map
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      Alpha: 0.65
+    - Class: rviz_default_plugins/RobotModel
+      Enabled: true
+      Name: SELENE 5
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/Path
+      Name: A* route
+      Enabled: true
+      Topic:
+        Value: /selene/planned_path
+        Durability Policy: Transient Local
+      Color: 20; 230; 170
+    - Class: rviz_default_plugins/LaserScan
+      Name: Obstacle ranges
+      Enabled: true
+      Topic:
+        Value: /selene/scan
+        Reliability Policy: Best Effort
+      Color Transformer: FlatColor
+      Color: 255; 165; 24
+      Size (m): 0.06
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 12
+      Focal Point:
+        X: 5
+        Y: 12
+        Z: 0
+      Pitch: 0.85
+      Yaw: 0.7

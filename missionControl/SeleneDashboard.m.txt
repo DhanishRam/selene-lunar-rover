@@ -1,0 +1,51 @@
+classdef SeleneDashboard < matlab.apps.AppBase
+
+    properties (Access = public)
+        UIFigure     matlab.ui.Figure
+        Station      matlab.ui.container.Panel
+    end
+
+    properties (Access = public)
+        Console
+    end
+
+    methods (Access = private)
+
+        function startupFcn(app)
+            addpath(fileparts(fileparts(which('SeleneDashboard'))));
+            setupSelene();
+            app.Console = SeleneConsole(app.Station,seleneConfig());
+        end
+    end
+
+    methods (Access = private)
+
+        function createComponents(app)
+            app.UIFigure = uifigure('Visible','off');
+            app.UIFigure.Color = [0.04 0.07 0.11];
+            app.UIFigure.Position = [80 90 1230 780];
+            app.UIFigure.Name = 'SELENE  /  Mission Control';
+            app.Station = uipanel(app.UIFigure);
+            app.Station.BorderType = 'none';
+            app.Station.BackgroundColor = app.UIFigure.Color;
+            app.Station.Position = [1 1 1230 780];
+            app.UIFigure.Visible = 'on';
+        end
+    end
+
+    methods (Access = public)
+
+        function app = SeleneDashboard
+            createComponents(app)
+            registerApp(app, app.UIFigure)
+            runStartupFcn(app, @startupFcn)
+            if nargout == 0
+                clear app
+            end
+        end
+
+        function delete(app)
+            delete(app.UIFigure)
+        end
+    end
+end

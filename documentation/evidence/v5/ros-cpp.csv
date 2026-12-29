@@ -1,0 +1,4 @@
+recording,ticks,samples,alertTicks,maxError,medianNsPerTick,stateBytes
+combined,220,44,121,0,16.4053,400
+delayed,220,44,0,0,14.734,400
+pulse,220,44,20,0,14.2123,400

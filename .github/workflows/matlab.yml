@@ -1,0 +1,57 @@
+name: SELENE verification
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  portable:
+    name: C++ detector and mission records
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build C++17 and replay the MATLAB fixtures
+        run: |
+          cmake -S portable -B build
+          cmake --build build
+          ctest --test-dir build --output-on-failure
+      - name: Audit all paired assignments
+        run: |
+          python3 -m pip install "numpy>=2,<3"
+          python3 -m unittest discover -s tests -p 'test*.py' -v
+          python3 tools/physics5_validate.py
+          python3 tools/spin5.py
+          python3 tools/factorial5.py --check
+          node tools/replay5_check.js
+          python3 tools/test_audit.py
+          python3 tools/audit_v4.py
+      - name: Check the offline viewer and build the source release
+        run: |
+          node --check docs/viewer.js
+          node --check docs/viewer.check.js
+          node --check docs/telemetry.js
+          python3 packageReleases.py
+  smoke:
+    name: MATLAB headless regression suite
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: matlab-actions/setup-matlab@31e8a613854930ab264642ff7484d4461689f95c # v3.2.1
+        with:
+          release: R2026b
+      - uses: matlab-actions/run-command@bfa857648f4895aa98a446fe41c85e0788421ed5 # v3.3.0
+        with:
+          command: runSmoke; verifyV5(["terrain","drive","plant","detector","guard"]); testSlip5(); verifySpin5()
+        env:
+          # Public repositories can run these checks without a license token.
+          MLM_LICENSE_TOKEN: ${{ github.event.repository.private && secrets.MLM_LICENSE_TOKEN || '' }}

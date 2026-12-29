@@ -1,0 +1,30 @@
+rosbag2_bagfile_information:
+  version: 9
+  storage_identifier: sqlite3
+  duration:
+    nanoseconds: 2450000000
+  starting_time:
+    nanoseconds_since_epoch: 5050000000
+  message_count: 50
+  topics_with_message_count:
+    - topic_metadata:
+        name: /selene/test/cmd_vel
+        type: geometry_msgs/msg/TwistStamped
+        serialization_format: cdr
+        offered_qos_profiles:
+          []
+        type_description_hash: ""
+      message_count: 50
+  compression_format: ""
+  compression_mode: ""
+  relative_file_paths:
+    - tp64038e48_1e1a_469e_93ea_65d99dcdb7b3_0.db3
+  files:
+    - path: tp64038e48_1e1a_469e_93ea_65d99dcdb7b3_0.db3
+      starting_time:
+        nanoseconds_since_epoch: 5050000000
+      duration:
+        nanoseconds: 2450000000
+      message_count: 50
+  custom_data: ~
+  ros_distro: ""

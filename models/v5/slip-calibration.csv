@@ -1,0 +1,5 @@
+detector,alert,windows,positive,maps
+rule,0,5109,20,12
+rule,1,910,718,12
+tree,0,5168,2,12
+tree,1,818,735,12

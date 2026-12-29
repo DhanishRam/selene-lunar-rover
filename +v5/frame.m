@@ -1,0 +1,6 @@
+function f=frame(t,s,pose,z,P,scan,tilt,alert,mode,reason,route,body,known)
+%FRAME Logging/UI output only. No controller accepts a frame.
+f=struct('t',t,'state',s,'estimated',pose,'obs',z,'scan',scan,'tilt',tilt,...
+    'slip',alert,'mode',mode,'reason',reason,'route',route,'body',body,...
+    'sigma',sqrt(max(eig(P(1:2,1:2)))),'known',known);
+end

@@ -1,0 +1,34 @@
+Python 3.13.5
+NumPy 2.5.3
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+$ python3 tests/testRosReview5.py -v
+test_archived_turn_and_same_stamp_stop_injection (__main__.ActuatorTests.test_archived_turn_and_same_stamp_stop_injection) ... ok
+test_bad_packet_revokes_held_demand (__main__.ActuatorTests.test_bad_packet_revokes_held_demand) ... ok
+test_duplicate_publishers_cannot_keep_frozen_clock_alive (__main__.ActuatorTests.test_duplicate_publishers_cannot_keep_frozen_clock_alive) ... ok
+test_emergency_zero_wins_same_stamp_and_does_not_rearm (__main__.ActuatorTests.test_emergency_zero_wins_same_stamp_and_does_not_rearm) ... ok
+test_reordered_command_does_not_replace_brake (__main__.ActuatorTests.test_reordered_command_does_not_replace_brake) ... ok
+test_simulation_deadline_and_reversal (__main__.ActuatorTests.test_simulation_deadline_and_reversal) ... ok
+test_invalid_grid_and_odometry (__main__.AdapterTests.test_invalid_grid_and_odometry) ... ok
+test_joint_order_and_malformed_arrays (__main__.AdapterTests.test_joint_order_and_malformed_arrays) ... ok
+test_replayed_stationary_odometry_cannot_complete_arrival (__main__.AdapterTests.test_replayed_stationary_odometry_cannot_complete_arrival) ... ok
+test_startup_skew_and_outlier (__main__.AdapterTests.test_startup_skew_and_outlier) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.016s
+
+OK
+$ python3 ros2_ws/tests/offline.py --out "$d/ros-offline.csv"
+URDF consistency passed, 6 wheels, 27.2 kg, 14 movable joints.
+Guard checks passed. sizeof Guard = 136, SlipDetector = 400 bytes
+C++ adapter checks passed (clock, request, battery, scan, motion).
+Separate turn demonstration [5100, 'nominal', 'estimated_arrival', 821, 10.023253, 14.777105, 0.417676, 0.0, '']
+nominal [5104, 'nominal', 'estimated_arrival', 287, 5.78208, 11.974143, 0.417293, 0.0, '']
+lost_command [5104, 'lost_command', 'command', 134, 3.077187, 11.977407, 0.410795, 0.0, 200]
+delayed [5104, 'delayed', 'command', 130, 3.053522, 11.977866, 0.410795, 0.0, 0]
+imu_loss [5104, 'imu_loss', 'command', 134, 3.077187, 11.977407, 0.410795, 0.0, 200]
+bad_scan [5104, 'bad_scan', 'scan', 130, 3.053522, 11.977866, 0.410795, 0.0, 0]
+low_battery [5104, 'low_battery', 'reserve', 130, 3.053522, 11.977866, 0.410795, 0.0, 0]
+30 offline kernel trials in 3.54 s. ROS 2 not exercised.
+ros-drive.csv matches archive byte for byte
+ros-offline.csv matches archive byte for byte
+ros-route.csv matches archive byte for byte

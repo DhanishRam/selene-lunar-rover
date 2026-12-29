@@ -1,0 +1,19 @@
+.superpowers/
+.DS_Store
+slprj/
+*.slxc
+*.asv
+*.autosave
+results/
+dist/
+*.log
+# Local planning material is separate from the distributable source.
+/SELENE-planning/
+/SELENE-Planning-Kit.zip
+/myTraverse.mat
+*.m~
+.env
+*.lic
+/build/
+/portable/build/
+__pycache__/

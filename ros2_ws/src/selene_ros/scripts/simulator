@@ -1,0 +1,3 @@
+#!/usr/bin/env python3
+from selene_ros.nodes import main
+main('simulator')

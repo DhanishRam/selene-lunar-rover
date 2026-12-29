@@ -1,0 +1,1881 @@
+{
+  "synthetic": {
+    "distance": {
+      "assigned": 500,
+      "moved": 481,
+      "outcomes": {
+        "arrived": 481,
+        "no-launch": 19,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 7,
+        "unreachable": 12
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 2624,
+          "fp": 293,
+          "fn": 18,
+          "tn": 172336,
+          "n": 175271,
+          "precision": 0.8995543366472403,
+          "recall": 0.9931869795609387,
+          "F1": 0.9440546860946213
+        },
+        "tree": {
+          "tp": 2353,
+          "fp": 13,
+          "fn": 289,
+          "tn": 172616,
+          "n": 175271,
+          "precision": 0.9945054945054945,
+          "recall": 0.8906131718395155,
+          "F1": 0.9396964856230032
+        },
+        "guarded": {
+          "tp": 2635,
+          "fp": 700,
+          "fn": 7,
+          "tn": 171929,
+          "n": 175271,
+          "precision": 0.7901049475262368,
+          "recall": 0.9973504920514762,
+          "F1": 0.8817132340639117
+        }
+      },
+      "min_clearance_bound_m": 0.773385961519856,
+      "max_position_error_m": 0.28066527040227357,
+      "peak_pitch_deg": 14.818131491004506,
+      "peak_roll_deg": 14.973328225768759,
+      "median_plan_ms": 0.42016699990199413,
+      "median_rtf": 7395.7139115595755,
+      "mean_launch_cpu_ms": 11.775286902286883,
+      "mean_launch_wall_ms": 16.02960308940182
+    },
+    "grade": {
+      "assigned": 500,
+      "moved": 481,
+      "outcomes": {
+        "arrived": 481,
+        "no-launch": 19,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 7,
+        "unreachable": 12
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 2120,
+          "fp": 269,
+          "fn": 18,
+          "tn": 192355,
+          "n": 194762,
+          "precision": 0.8874005860192549,
+          "recall": 0.9915809167446211,
+          "F1": 0.9366026065827259
+        },
+        "tree": {
+          "tp": 1916,
+          "fp": 23,
+          "fn": 222,
+          "tn": 192601,
+          "n": 194762,
+          "precision": 0.9881382155750387,
+          "recall": 0.8961646398503275,
+          "F1": 0.93990679421143
+        },
+        "guarded": {
+          "tp": 2106,
+          "fp": 742,
+          "fn": 32,
+          "tn": 191882,
+          "n": 194762,
+          "precision": 0.7394662921348315,
+          "recall": 0.9850327408793265,
+          "F1": 0.8447653429602888
+        }
+      },
+      "min_clearance_bound_m": 0.7336372216595193,
+      "max_position_error_m": 0.25117003749421196,
+      "peak_pitch_deg": 14.657958636088798,
+      "peak_roll_deg": 14.148028553525187,
+      "median_plan_ms": 1.3395420000961167,
+      "median_rtf": 6560.097808149157,
+      "mean_launch_cpu_ms": 14.714141372141363,
+      "mean_launch_wall_ms": 20.374412139299125
+    },
+    "common_arrivals": 481,
+    "paired": {
+      "seconds": {
+        "distance": 91.1991683991684,
+        "grade": 101.3235966735967,
+        "difference": 10.124428274428276,
+        "paired_bootstrap95": [
+          9.318271829521828,
+          10.944251559251557
+        ]
+      },
+      "Wh": {
+        "distance": 0.3023369152641231,
+        "grade": 0.3204408188139128,
+        "difference": 0.01810390354978965,
+        "paired_bootstrap95": [
+          0.01619300973503063,
+          0.020038963020657496
+        ]
+      },
+      "distance_m": {
+        "distance": 39.30701841874283,
+        "grade": 39.35455535447356,
+        "difference": 0.04753693573073141,
+        "paired_bootstrap95": [
+          -0.02245263521037538,
+          0.1186318989430882
+        ]
+      },
+      "pitch_deg": {
+        "distance": 10.699412144715124,
+        "grade": 9.022189871335636,
+        "difference": -1.6772222733794888,
+        "paired_bootstrap95": [
+          -1.8523428370902622,
+          -1.5089328896174736
+        ]
+      },
+      "roll_deg": {
+        "distance": 10.524649956648936,
+        "grade": 8.831489989241497,
+        "difference": -1.693159967407439,
+        "paired_bootstrap95": [
+          -1.8912560384471633,
+          -1.5018353409950829
+        ]
+      },
+      "rmse_m": {
+        "distance": 0.04837655648567524,
+        "grade": 0.04270961820342275,
+        "difference": -0.005666938282252485,
+        "paired_bootstrap95": [
+          -0.0060145896890776524,
+          -0.005325644818700657
+        ]
+      },
+      "clearance_m": {
+        "distance": 1.0881272411378187,
+        "grade": 1.059859001061192,
+        "difference": -0.02826824007662656,
+        "paired_bootstrap95": [
+          -0.03440395382343017,
+          -0.022359485413557343
+        ]
+      },
+      "plan_ms": {
+        "distance": 0.6354735987628441,
+        "grade": 1.683982422049224,
+        "difference": 1.04850882328638,
+        "paired_bootstrap95": [
+          0.9282499362729824,
+          1.1671941212554209
+        ]
+      }
+    }
+  },
+  "NASA": {
+    "distance": {
+      "assigned": 100,
+      "moved": 42,
+      "outcomes": {
+        "arrived": 42,
+        "no-launch": 58,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 58,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 278,
+          "fp": 0,
+          "fn": 3,
+          "tn": 8600,
+          "n": 8881,
+          "precision": 1.0,
+          "recall": 0.9893238434163701,
+          "F1": 0.9946332737030411
+        },
+        "tree": {
+          "tp": 243,
+          "fp": 0,
+          "fn": 38,
+          "tn": 8600,
+          "n": 8881,
+          "precision": 1.0,
+          "recall": 0.8647686832740213,
+          "F1": 0.9274809160305344
+        },
+        "guarded": {
+          "tp": 281,
+          "fp": 49,
+          "fn": 0,
+          "tn": 8551,
+          "n": 8881,
+          "precision": 0.8515151515151516,
+          "recall": 1.0,
+          "F1": 0.9198036006546645
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.271401951713177,
+      "peak_pitch_deg": 13.908160659390562,
+      "peak_roll_deg": 12.984961535349676,
+      "median_plan_ms": 0.13800049987366947,
+      "median_rtf": 10093.44512210878,
+      "mean_launch_cpu_ms": 5.349214285714205,
+      "mean_launch_wall_ms": 5.472459285751289
+    },
+    "grade": {
+      "assigned": 100,
+      "moved": 42,
+      "outcomes": {
+        "arrived": 42,
+        "no-launch": 58,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 58,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 276,
+          "fp": 2,
+          "fn": 6,
+          "tn": 11176,
+          "n": 11460,
+          "precision": 0.9928057553956835,
+          "recall": 0.9787234042553191,
+          "F1": 0.9857142857142858
+        },
+        "tree": {
+          "tp": 245,
+          "fp": 0,
+          "fn": 37,
+          "tn": 11178,
+          "n": 11460,
+          "precision": 1.0,
+          "recall": 0.8687943262411347,
+          "F1": 0.9297912713472486
+        },
+        "guarded": {
+          "tp": 282,
+          "fp": 48,
+          "fn": 0,
+          "tn": 11130,
+          "n": 11460,
+          "precision": 0.8545454545454545,
+          "recall": 1.0,
+          "F1": 0.9215686274509803
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.23308839552625052,
+      "peak_pitch_deg": 13.908160659390562,
+      "peak_roll_deg": 12.980079130313314,
+      "median_plan_ms": 0.5002705001970753,
+      "median_rtf": 8876.496080071312,
+      "mean_launch_cpu_ms": 7.732785714285779,
+      "mean_launch_wall_ms": 7.9007043333647395
+    },
+    "common_arrivals": 42,
+    "paired": {
+      "seconds": {
+        "distance": 52.95,
+        "grade": 68.32857142857142,
+        "difference": 15.37857142857143
+      },
+      "Wh": {
+        "distance": 0.20219769135129712,
+        "grade": 0.23616594041410544,
+        "difference": 0.03396824906280831
+      },
+      "distance_m": {
+        "distance": 31.76209002013921,
+        "grade": 31.764273109709773,
+        "difference": 0.002183089570559291
+      },
+      "pitch_deg": {
+        "distance": 6.961752426912822,
+        "grade": 6.966663486002368,
+        "difference": 0.004911059089545409
+      },
+      "roll_deg": {
+        "distance": 7.345296965563101,
+        "grade": 7.4069655250554876,
+        "difference": 0.06166855949238622
+      },
+      "rmse_m": {
+        "distance": 0.060961291919937544,
+        "grade": 0.04890059711944722,
+        "difference": -0.012060694800490318
+      },
+      "clearance_m": {
+        "distance": 1.2085115477617048,
+        "grade": 1.2085115477617048,
+        "difference": 0.0
+      },
+      "plan_ms": {
+        "distance": 0.15102578570457853,
+        "grade": 0.6671319047741452,
+        "difference": 0.5161061190695667
+      }
+    }
+  },
+  "development": {
+    "distance": {
+      "assigned": 50,
+      "moved": 20,
+      "outcomes": {
+        "arrived": 20,
+        "no-launch": 30,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 30,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 127,
+          "fp": 0,
+          "fn": 2,
+          "tn": 4110,
+          "n": 4239,
+          "precision": 1.0,
+          "recall": 0.9844961240310077,
+          "F1": 0.9921875
+        },
+        "tree": {
+          "tp": 111,
+          "fp": 0,
+          "fn": 18,
+          "tn": 4110,
+          "n": 4239,
+          "precision": 1.0,
+          "recall": 0.8604651162790697,
+          "F1": 0.925
+        },
+        "guarded": {
+          "tp": 129,
+          "fp": 21,
+          "fn": 0,
+          "tn": 4089,
+          "n": 4239,
+          "precision": 0.86,
+          "recall": 1.0,
+          "F1": 0.9247311827956989
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.25800861363046207,
+      "peak_pitch_deg": 13.908160659390562,
+      "peak_roll_deg": 12.982748257352242,
+      "median_plan_ms": 0.15652100000806968,
+      "median_rtf": 9540.242814897298,
+      "mean_launch_cpu_ms": 5.656549999999871,
+      "mean_launch_wall_ms": 5.803306049938328
+    },
+    "grade": {
+      "assigned": 50,
+      "moved": 20,
+      "outcomes": {
+        "arrived": 20,
+        "no-launch": 30,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 30,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 127,
+          "fp": 1,
+          "fn": 3,
+          "tn": 5471,
+          "n": 5602,
+          "precision": 0.9921875,
+          "recall": 0.9769230769230769,
+          "F1": 0.9844961240310077
+        },
+        "tree": {
+          "tp": 112,
+          "fp": 0,
+          "fn": 18,
+          "tn": 5472,
+          "n": 5602,
+          "precision": 1.0,
+          "recall": 0.8615384615384616,
+          "F1": 0.9256198347107438
+        },
+        "guarded": {
+          "tp": 130,
+          "fp": 20,
+          "fn": 0,
+          "tn": 5452,
+          "n": 5602,
+          "precision": 0.8666666666666667,
+          "recall": 1.0,
+          "F1": 0.9285714285714286
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.21327540729999583,
+      "peak_pitch_deg": 13.908160659390562,
+      "peak_roll_deg": 12.980079130313314,
+      "median_plan_ms": 0.4615625000496948,
+      "median_rtf": 8426.201625154183,
+      "mean_launch_cpu_ms": 8.25685000000025,
+      "mean_launch_wall_ms": 8.52545825002835
+    },
+    "common_arrivals": 20,
+    "paired": {
+      "seconds": {
+        "distance": 53.0825,
+        "grade": 70.14000000000001,
+        "difference": 17.057499999999997
+      },
+      "Wh": {
+        "distance": 0.2050669440302994,
+        "grade": 0.24276549575627926,
+        "difference": 0.03769855172597974
+      },
+      "distance_m": {
+        "distance": 31.760172329068343,
+        "grade": 31.75696867025717,
+        "difference": -0.003203658811183452
+      },
+      "pitch_deg": {
+        "distance": 7.505446624081699,
+        "grade": 7.517285074960324,
+        "difference": 0.011838450878627005
+      },
+      "roll_deg": {
+        "distance": 8.264306029597762,
+        "grade": 8.330174836388863,
+        "difference": 0.06586880679110338
+      },
+      "rmse_m": {
+        "distance": 0.06119178208262377,
+        "grade": 0.04838192078623427,
+        "difference": -0.012809861296389492
+      },
+      "clearance_m": {
+        "distance": 1.2085174658793236,
+        "grade": 1.2085174658793236,
+        "difference": 0.0
+      },
+      "plan_ms": {
+        "distance": 0.16454780000003666,
+        "grade": 0.7076604500298345,
+        "difference": 0.5431126500297978
+      }
+    }
+  },
+  "heldout": {
+    "distance": {
+      "assigned": 50,
+      "moved": 22,
+      "outcomes": {
+        "arrived": 22,
+        "no-launch": 28,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 28,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 151,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4490,
+          "n": 4642,
+          "precision": 1.0,
+          "recall": 0.993421052631579,
+          "F1": 0.9966996699669967
+        },
+        "tree": {
+          "tp": 132,
+          "fp": 0,
+          "fn": 20,
+          "tn": 4490,
+          "n": 4642,
+          "precision": 1.0,
+          "recall": 0.868421052631579,
+          "F1": 0.9295774647887324
+        },
+        "guarded": {
+          "tp": 152,
+          "fp": 28,
+          "fn": 0,
+          "tn": 4462,
+          "n": 4642,
+          "precision": 0.8444444444444444,
+          "recall": 1.0,
+          "F1": 0.9156626506024096
+        }
+      },
+      "min_clearance_bound_m": 1.2084805678282904,
+      "max_position_error_m": 0.271401951713177,
+      "peak_pitch_deg": 13.28220518670815,
+      "peak_roll_deg": 12.984961535349676,
+      "median_plan_ms": 0.13549999994211248,
+      "median_rtf": 10595.385425222661,
+      "mean_launch_cpu_ms": 5.069818181818145,
+      "mean_launch_wall_ms": 5.171689500126707
+    },
+    "grade": {
+      "assigned": 50,
+      "moved": 22,
+      "outcomes": {
+        "arrived": 22,
+        "no-launch": 28,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 28,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 149,
+          "fp": 1,
+          "fn": 3,
+          "tn": 5705,
+          "n": 5858,
+          "precision": 0.9933333333333333,
+          "recall": 0.9802631578947368,
+          "F1": 0.9867549668874173
+        },
+        "tree": {
+          "tp": 133,
+          "fp": 0,
+          "fn": 19,
+          "tn": 5706,
+          "n": 5858,
+          "precision": 1.0,
+          "recall": 0.875,
+          "F1": 0.9333333333333333
+        },
+        "guarded": {
+          "tp": 152,
+          "fp": 28,
+          "fn": 0,
+          "tn": 5678,
+          "n": 5858,
+          "precision": 0.8444444444444444,
+          "recall": 1.0,
+          "F1": 0.9156626506024096
+        }
+      },
+      "min_clearance_bound_m": 1.2084805678282904,
+      "max_position_error_m": 0.23308839552625052,
+      "peak_pitch_deg": 13.283563462741316,
+      "peak_roll_deg": 12.925576638775263,
+      "median_plan_ms": 0.5987495001136267,
+      "median_rtf": 9105.622360843648,
+      "mean_launch_cpu_ms": 7.256363636363535,
+      "mean_launch_wall_ms": 7.332746227306912
+    },
+    "common_arrivals": 22,
+    "paired": {
+      "seconds": {
+        "distance": 52.82954545454547,
+        "grade": 66.68181818181817,
+        "difference": 13.85227272727273
+      },
+      "Wh": {
+        "distance": 0.19958927982493135,
+        "grade": 0.23016634464849295,
+        "difference": 0.03057706482356157
+      },
+      "distance_m": {
+        "distance": 31.763833375658184,
+        "grade": 31.77091350921215,
+        "difference": 0.007080133553961784
+      },
+      "pitch_deg": {
+        "distance": 6.467484974941118,
+        "grade": 6.466098405131499,
+        "difference": -0.0013865698096196784
+      },
+      "roll_deg": {
+        "distance": 6.5098341800770445,
+        "grade": 6.567684332934232,
+        "difference": 0.057850152857188815
+      },
+      "rmse_m": {
+        "distance": 0.06075175540840461,
+        "grade": 0.04937212105873172,
+        "difference": -0.01137963434967289
+      },
+      "clearance_m": {
+        "distance": 1.2085061676547786,
+        "grade": 1.2085061676547786,
+        "difference": 0.0
+      },
+      "plan_ms": {
+        "distance": 0.1387330454359802,
+        "grade": 0.6302877727235185,
+        "difference": 0.4915547272875384
+      }
+    }
+  },
+  "Site01": {
+    "distance": {
+      "assigned": 25,
+      "moved": 13,
+      "outcomes": {
+        "arrived": 13,
+        "no-launch": 12,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 12,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 89,
+          "fp": 0,
+          "fn": 1,
+          "tn": 2664,
+          "n": 2754,
+          "precision": 1.0,
+          "recall": 0.9888888888888889,
+          "F1": 0.994413407821229
+        },
+        "tree": {
+          "tp": 78,
+          "fp": 0,
+          "fn": 12,
+          "tn": 2664,
+          "n": 2754,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "F1": 0.9285714285714286
+        },
+        "guarded": {
+          "tp": 90,
+          "fp": 15,
+          "fn": 0,
+          "tn": 2649,
+          "n": 2754,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "F1": 0.9230769230769231
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.25800861363046207,
+      "peak_pitch_deg": 13.908160659390562,
+      "peak_roll_deg": 12.982748257352242,
+      "median_plan_ms": 0.17254099975616555,
+      "median_rtf": 9240.708125483232,
+      "mean_launch_cpu_ms": 5.85046153846136,
+      "mean_launch_wall_ms": 6.022467692288886
+    },
+    "grade": {
+      "assigned": 25,
+      "moved": 13,
+      "outcomes": {
+        "arrived": 13,
+        "no-launch": 12,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 12,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 89,
+          "fp": 1,
+          "fn": 2,
+          "tn": 3508,
+          "n": 3600,
+          "precision": 0.9888888888888889,
+          "recall": 0.978021978021978,
+          "F1": 0.9834254143646409
+        },
+        "tree": {
+          "tp": 79,
+          "fp": 0,
+          "fn": 12,
+          "tn": 3509,
+          "n": 3600,
+          "precision": 1.0,
+          "recall": 0.8681318681318682,
+          "F1": 0.9294117647058824
+        },
+        "guarded": {
+          "tp": 91,
+          "fp": 14,
+          "fn": 0,
+          "tn": 3495,
+          "n": 3600,
+          "precision": 0.8666666666666667,
+          "recall": 1.0,
+          "F1": 0.9285714285714286
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.21327540729999583,
+      "peak_pitch_deg": 13.908160659390562,
+      "peak_roll_deg": 12.980079130313314,
+      "median_plan_ms": 0.41224999995392864,
+      "median_rtf": 8465.630039503276,
+      "mean_launch_cpu_ms": 8.30607692307708,
+      "mean_launch_wall_ms": 8.575759538521547
+    },
+    "common_arrivals": 13,
+    "paired": {
+      "seconds": {
+        "distance": 53.03461538461538,
+        "grade": 69.33846153846154,
+        "difference": 16.303846153846152
+      },
+      "Wh": {
+        "distance": 0.1909130695565208,
+        "grade": 0.22693378286643773,
+        "difference": 0.03602071330991692
+      },
+      "distance_m": {
+        "distance": 31.76259699701172,
+        "grade": 31.760915306309535,
+        "difference": -0.0016816907021845505
+      },
+      "pitch_deg": {
+        "distance": 7.269491537337098,
+        "grade": 7.298735690680674,
+        "difference": 0.02924415334357626
+      },
+      "roll_deg": {
+        "distance": 7.813279962547458,
+        "grade": 7.85731849923635,
+        "difference": 0.04403853668889188
+      },
+      "rmse_m": {
+        "distance": 0.061068081229415906,
+        "grade": 0.04845947338297241,
+        "difference": -0.01260860784644351
+      },
+      "clearance_m": {
+        "distance": 1.2085153202574268,
+        "grade": 1.2085153202574268,
+        "difference": 0.0
+      },
+      "plan_ms": {
+        "distance": 0.17974030771046484,
+        "grade": 0.5393462307928041,
+        "difference": 0.35960592308233924
+      }
+    }
+  },
+  "Site04": {
+    "distance": {
+      "assigned": 25,
+      "moved": 7,
+      "outcomes": {
+        "arrived": 7,
+        "no-launch": 18,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 18,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 38,
+          "fp": 0,
+          "fn": 1,
+          "tn": 1446,
+          "n": 1485,
+          "precision": 1.0,
+          "recall": 0.9743589743589743,
+          "F1": 0.987012987012987
+        },
+        "tree": {
+          "tp": 33,
+          "fp": 0,
+          "fn": 6,
+          "tn": 1446,
+          "n": 1485,
+          "precision": 1.0,
+          "recall": 0.8461538461538461,
+          "F1": 0.9166666666666666
+        },
+        "guarded": {
+          "tp": 39,
+          "fp": 6,
+          "fn": 0,
+          "tn": 1440,
+          "n": 1485,
+          "precision": 0.8666666666666667,
+          "recall": 1.0,
+          "F1": 0.9285714285714286
+        }
+      },
+      "min_clearance_bound_m": 1.2085043515110854,
+      "max_position_error_m": 0.2519223497249029,
+      "peak_pitch_deg": 12.155459680524153,
+      "peak_roll_deg": 11.248820100635507,
+      "median_plan_ms": 0.11854099966512877,
+      "median_rtf": 10254.509178869812,
+      "mean_launch_cpu_ms": 5.296428571428535,
+      "mean_launch_wall_ms": 5.396291571287293
+    },
+    "grade": {
+      "assigned": 25,
+      "moved": 7,
+      "outcomes": {
+        "arrived": 7,
+        "no-launch": 18,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 18,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 38,
+          "fp": 0,
+          "fn": 1,
+          "tn": 1963,
+          "n": 2002,
+          "precision": 1.0,
+          "recall": 0.9743589743589743,
+          "F1": 0.987012987012987
+        },
+        "tree": {
+          "tp": 33,
+          "fp": 0,
+          "fn": 6,
+          "tn": 1963,
+          "n": 2002,
+          "precision": 1.0,
+          "recall": 0.8461538461538461,
+          "F1": 0.9166666666666666
+        },
+        "guarded": {
+          "tp": 39,
+          "fp": 6,
+          "fn": 0,
+          "tn": 1957,
+          "n": 2002,
+          "precision": 0.8666666666666667,
+          "recall": 1.0,
+          "F1": 0.9285714285714286
+        }
+      },
+      "min_clearance_bound_m": 1.2085043515110854,
+      "max_position_error_m": 0.19703336469047528,
+      "peak_pitch_deg": 12.11537988979019,
+      "peak_roll_deg": 11.251315053338729,
+      "median_plan_ms": 0.8709170001566235,
+      "median_rtf": 8386.773210805091,
+      "mean_launch_cpu_ms": 8.16542857142899,
+      "mean_launch_wall_ms": 8.432041571398129
+    },
+    "common_arrivals": 7,
+    "paired": {
+      "seconds": {
+        "distance": 53.17142857142857,
+        "grade": 71.62857142857143,
+        "difference": 18.45714285714286
+      },
+      "Wh": {
+        "distance": 0.23135271091017406,
+        "grade": 0.27216724826598476,
+        "difference": 0.04081453735581069
+      },
+      "distance_m": {
+        "distance": 31.755669374316373,
+        "grade": 31.749639203302763,
+        "difference": -0.006030171013609983
+      },
+      "pitch_deg": {
+        "distance": 7.943648928035955,
+        "grade": 7.923162502908248,
+        "difference": -0.020486425127707326
+      },
+      "roll_deg": {
+        "distance": 9.10192586840547,
+        "grade": 9.208336605386394,
+        "difference": 0.10641073698092475
+      },
+      "rmse_m": {
+        "distance": 0.06142151223858118,
+        "grade": 0.048237894535149144,
+        "difference": -0.013183617703432031
+      },
+      "clearance_m": {
+        "distance": 1.2085214506057036,
+        "grade": 1.2085214506057036,
+        "difference": 0.0
+      },
+      "plan_ms": {
+        "distance": 0.1363331428235272,
+        "grade": 1.0202440000414623,
+        "difference": 0.8839108572179352
+      }
+    }
+  },
+  "Site20": {
+    "distance": {
+      "assigned": 25,
+      "moved": 15,
+      "outcomes": {
+        "arrived": 15,
+        "no-launch": 10,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 10,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 100,
+          "fp": 0,
+          "fn": 1,
+          "tn": 3060,
+          "n": 3161,
+          "precision": 1.0,
+          "recall": 0.9900990099009901,
+          "F1": 0.9950248756218906
+        },
+        "tree": {
+          "tp": 88,
+          "fp": 0,
+          "fn": 13,
+          "tn": 3060,
+          "n": 3161,
+          "precision": 1.0,
+          "recall": 0.8712871287128713,
+          "F1": 0.9312169312169312
+        },
+        "guarded": {
+          "tp": 101,
+          "fp": 19,
+          "fn": 0,
+          "tn": 3041,
+          "n": 3161,
+          "precision": 0.8416666666666667,
+          "recall": 1.0,
+          "F1": 0.9140271493212669
+        }
+      },
+      "min_clearance_bound_m": 1.208482318410623,
+      "max_position_error_m": 0.271401951713177,
+      "peak_pitch_deg": 13.28220518670815,
+      "peak_roll_deg": 12.925269974433602,
+      "median_plan_ms": 0.1332080000793212,
+      "median_rtf": 10604.388553902598,
+      "mean_launch_cpu_ms": 5.026066666666651,
+      "mean_launch_wall_ms": 5.085063933438505
+    },
+    "grade": {
+      "assigned": 25,
+      "moved": 15,
+      "outcomes": {
+        "arrived": 15,
+        "no-launch": 10,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 10,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 98,
+          "fp": 1,
+          "fn": 3,
+          "tn": 3874,
+          "n": 3976,
+          "precision": 0.98989898989899,
+          "recall": 0.9702970297029703,
+          "F1": 0.98
+        },
+        "tree": {
+          "tp": 88,
+          "fp": 0,
+          "fn": 13,
+          "tn": 3875,
+          "n": 3976,
+          "precision": 1.0,
+          "recall": 0.8712871287128713,
+          "F1": 0.9312169312169312
+        },
+        "guarded": {
+          "tp": 101,
+          "fp": 19,
+          "fn": 0,
+          "tn": 3856,
+          "n": 3976,
+          "precision": 0.8416666666666667,
+          "recall": 1.0,
+          "F1": 0.9140271493212669
+        }
+      },
+      "min_clearance_bound_m": 1.208482318410623,
+      "max_position_error_m": 0.23308839552625052,
+      "peak_pitch_deg": 13.283563462741316,
+      "peak_roll_deg": 12.925576638775263,
+      "median_plan_ms": 0.6427089997487201,
+      "median_rtf": 9150.205002049035,
+      "mean_launch_cpu_ms": 7.234666666666456,
+      "mean_launch_wall_ms": 7.299777800047498
+    },
+    "common_arrivals": 15,
+    "paired": {
+      "seconds": {
+        "distance": 52.78666666666667,
+        "grade": 66.37333333333333,
+        "difference": 13.586666666666668
+      },
+      "Wh": {
+        "distance": 0.20014636348513073,
+        "grade": 0.23010905095965875,
+        "difference": 0.029962687474527974
+      },
+      "distance_m": {
+        "distance": 31.76690193694723,
+        "grade": 31.767639804733758,
+        "difference": 0.0007378677865238122
+      },
+      "pitch_deg": {
+        "distance": 6.141456079652499,
+        "grade": 6.138065329258722,
+        "difference": -0.0033907503937759802
+      },
+      "roll_deg": {
+        "distance": 6.362581443561925,
+        "grade": 6.427405291502468,
+        "difference": 0.06482384794054526
+      },
+      "rmse_m": {
+        "distance": 0.06095962163626011,
+        "grade": 0.049636986403328476,
+        "difference": -0.011322635232931626
+      },
+      "clearance_m": {
+        "distance": 1.2085078307202373,
+        "grade": 1.2085078307202373,
+        "difference": 0.0
+      },
+      "plan_ms": {
+        "distance": 0.1361333999739145,
+        "grade": 0.622533333322887,
+        "difference": 0.4863999333489725
+      }
+    }
+  },
+  "Site23": {
+    "distance": {
+      "assigned": 25,
+      "moved": 7,
+      "outcomes": {
+        "arrived": 7,
+        "no-launch": 18,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 18,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 51,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1430,
+          "n": 1481,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "tree": {
+          "tp": 44,
+          "fp": 0,
+          "fn": 7,
+          "tn": 1430,
+          "n": 1481,
+          "precision": 1.0,
+          "recall": 0.8627450980392157,
+          "F1": 0.9263157894736842
+        },
+        "guarded": {
+          "tp": 51,
+          "fp": 9,
+          "fn": 0,
+          "tn": 1421,
+          "n": 1481,
+          "precision": 0.85,
+          "recall": 1.0,
+          "F1": 0.918918918918919
+        }
+      },
+      "min_clearance_bound_m": 1.2084805678282904,
+      "max_position_error_m": 0.23781302388215445,
+      "peak_pitch_deg": 12.121831522405342,
+      "peak_roll_deg": 12.984961535349676,
+      "median_plan_ms": 0.13779199980490375,
+      "median_rtf": 10586.382296542724,
+      "mean_launch_cpu_ms": 5.1635714285713465,
+      "mean_launch_wall_ms": 5.3573157144585695
+    },
+    "grade": {
+      "assigned": 25,
+      "moved": 7,
+      "outcomes": {
+        "arrived": 7,
+        "no-launch": 18,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 18,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 51,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1831,
+          "n": 1882,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "tree": {
+          "tp": 45,
+          "fp": 0,
+          "fn": 6,
+          "tn": 1831,
+          "n": 1882,
+          "precision": 1.0,
+          "recall": 0.8823529411764706,
+          "F1": 0.9375
+        },
+        "guarded": {
+          "tp": 51,
+          "fp": 9,
+          "fn": 0,
+          "tn": 1822,
+          "n": 1882,
+          "precision": 0.85,
+          "recall": 1.0,
+          "F1": 0.918918918918919
+        }
+      },
+      "min_clearance_bound_m": 1.2084805678282904,
+      "max_position_error_m": 0.20139498706524206,
+      "peak_pitch_deg": 12.12748471749664,
+      "peak_roll_deg": 12.907220569590448,
+      "median_plan_ms": 0.5985830002828152,
+      "median_rtf": 8976.371922067028,
+      "mean_launch_cpu_ms": 7.3028571428572775,
+      "mean_launch_wall_ms": 7.4033928571485115
+    },
+    "common_arrivals": 7,
+    "paired": {
+      "seconds": {
+        "distance": 52.92142857142857,
+        "grade": 67.34285714285714,
+        "difference": 14.421428571428574
+      },
+      "Wh": {
+        "distance": 0.19839552912450406,
+        "grade": 0.23028911683885192,
+        "difference": 0.03189358771434785
+      },
+      "distance_m": {
+        "distance": 31.757257887181648,
+        "grade": 31.77792859023726,
+        "difference": 0.02067070305561458
+      },
+      "pitch_deg": {
+        "distance": 7.166118321988164,
+        "grade": 7.169026424858879,
+        "difference": 0.0029081028707152535
+      },
+      "roll_deg": {
+        "distance": 6.825375758323729,
+        "grade": 6.86828227885944,
+        "difference": 0.04290652053571071
+      },
+      "rmse_m": {
+        "distance": 0.06030632777728568,
+        "grade": 0.048804552463167235,
+        "difference": -0.011501775314118447
+      },
+      "clearance_m": {
+        "distance": 1.2085026039430813,
+        "grade": 1.2085026039430813,
+        "difference": 0.0
+      },
+      "plan_ms": {
+        "distance": 0.14430371428326388,
+        "grade": 0.6469044285820148,
+        "difference": 0.502600714298751
+      }
+    }
+  },
+  "lunar_faults": {
+    "none": {
+      "assigned": 10,
+      "moved": 10,
+      "outcomes": {
+        "arrived": 10,
+        "no-launch": 0,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 0,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2188,
+          "n": 2236,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "tree": {
+          "tp": 44,
+          "fp": 0,
+          "fn": 4,
+          "tn": 2188,
+          "n": 2236,
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "F1": 0.9565217391304348
+        },
+        "guarded": {
+          "tp": 48,
+          "fp": 12,
+          "fn": 0,
+          "tn": 2176,
+          "n": 2236,
+          "precision": 0.8,
+          "recall": 1.0,
+          "F1": 0.8888888888888888
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.24617835451244674,
+      "peak_pitch_deg": 6.41939298931675,
+      "peak_roll_deg": 6.368280824024409,
+      "median_plan_ms": 0.26014550007857906,
+      "median_rtf": 9625.255687746772,
+      "mean_launch_cpu_ms": 6.037099999999995,
+      "mean_launch_wall_ms": 6.259500099940851
+    },
+    "blackout": {
+      "assigned": 10,
+      "moved": 10,
+      "outcomes": {
+        "arrived": 0,
+        "no-launch": 0,
+        "protective stop": 10,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 0,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 250,
+          "n": 250,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "tree": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 250,
+          "n": 250,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "guarded": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 250,
+          "n": 250,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.10160885578582515,
+      "peak_pitch_deg": 2.41013955950862,
+      "peak_roll_deg": 2.767766281897599,
+      "median_plan_ms": 0.29097900005581323,
+      "median_rtf": 3796.4280533429865,
+      "mean_launch_cpu_ms": 1.5700999999998189,
+      "mean_launch_wall_ms": 1.64984570001252
+    },
+    "command-loss": {
+      "assigned": 10,
+      "moved": 10,
+      "outcomes": {
+        "arrived": 0,
+        "no-launch": 0,
+        "protective stop": 10,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 0,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 260,
+          "n": 260,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "tree": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 260,
+          "n": 260,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "guarded": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 260,
+          "n": 260,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.08648668347580031,
+      "peak_pitch_deg": 2.41013955950862,
+      "peak_roll_deg": 2.767766281897599,
+      "median_plan_ms": 0.24964600015664473,
+      "median_rtf": 4207.933928208044,
+      "mean_launch_cpu_ms": 1.4537999999998164,
+      "mean_launch_wall_ms": 1.5130791998672066
+    },
+    "low-charge": {
+      "assigned": 10,
+      "moved": 10,
+      "outcomes": {
+        "arrived": 0,
+        "no-launch": 0,
+        "protective stop": 10,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 0,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1195,
+          "n": 1243,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "tree": {
+          "tp": 44,
+          "fp": 0,
+          "fn": 4,
+          "tn": 1195,
+          "n": 1243,
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "F1": 0.9565217391304348
+        },
+        "guarded": {
+          "tp": 48,
+          "fp": 12,
+          "fn": 0,
+          "tn": 1183,
+          "n": 1243,
+          "precision": 0.8,
+          "recall": 1.0,
+          "F1": 0.8888888888888888
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.24617835451244674,
+      "peak_pitch_deg": 4.80144401388469,
+      "peak_roll_deg": 2.767766281897599,
+      "median_plan_ms": 0.24168749973796366,
+      "median_rtf": 8964.255764361049,
+      "mean_launch_cpu_ms": 3.4725999999999146,
+      "mean_launch_wall_ms": 3.5415624000961543
+    },
+    "slip": {
+      "assigned": 10,
+      "moved": 10,
+      "outcomes": {
+        "arrived": 10,
+        "no-launch": 0,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 0,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 240,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2069,
+          "n": 2309,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "tree": {
+          "tp": 230,
+          "fp": 0,
+          "fn": 10,
+          "tn": 2069,
+          "n": 2309,
+          "precision": 1.0,
+          "recall": 0.9583333333333334,
+          "F1": 0.9787234042553191
+        },
+        "guarded": {
+          "tp": 240,
+          "fp": 30,
+          "fn": 0,
+          "tn": 2039,
+          "n": 2309,
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "F1": 0.9411764705882353
+        }
+      },
+      "min_clearance_bound_m": 1.208479841283266,
+      "max_position_error_m": 0.26901172855223665,
+      "peak_pitch_deg": 6.42390345742465,
+      "peak_roll_deg": 6.314709013855501,
+      "median_plan_ms": 0.255375000051572,
+      "median_rtf": 9709.677236399735,
+      "mean_launch_cpu_ms": 5.902200000000057,
+      "mean_launch_wall_ms": 6.018299800098248
+    }
+  },
+  "synthetic_faults": {
+    "none": {
+      "assigned": 20,
+      "moved": 20,
+      "outcomes": {
+        "arrived": 20,
+        "no-launch": 0,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 0,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 100,
+          "fp": 0,
+          "fn": 0,
+          "tn": 8158,
+          "n": 8258,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "tree": {
+          "tp": 87,
+          "fp": 0,
+          "fn": 13,
+          "tn": 8158,
+          "n": 8258,
+          "precision": 1.0,
+          "recall": 0.87,
+          "F1": 0.93048128342246
+        },
+        "guarded": {
+          "tp": 100,
+          "fp": 27,
+          "fn": 0,
+          "tn": 8131,
+          "n": 8258,
+          "precision": 0.7874015748031497,
+          "recall": 1.0,
+          "F1": 0.8810572687224669
+        }
+      },
+      "min_clearance_bound_m": 0.9935092181990242,
+      "max_position_error_m": 0.26433489852449543,
+      "peak_pitch_deg": 13.83684425894819,
+      "peak_roll_deg": 13.846105688283078,
+      "median_plan_ms": 0.7765205000396236,
+      "median_rtf": 7101.314997842042,
+      "mean_launch_cpu_ms": 13.59835000000001,
+      "mean_launch_wall_ms": 14.52228949997334
+    },
+    "blackout": {
+      "assigned": 20,
+      "moved": 20,
+      "outcomes": {
+        "arrived": 0,
+        "no-launch": 0,
+        "protective stop": 20,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 0,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 494,
+          "n": 494,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "tree": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 494,
+          "n": 494,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "guarded": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 494,
+          "n": 494,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        }
+      },
+      "min_clearance_bound_m": 1.2078646187490432,
+      "max_position_error_m": 0.12306976975557507,
+      "peak_pitch_deg": 10.390921983596481,
+      "peak_roll_deg": 7.48515136444979,
+      "median_plan_ms": 0.8637710000130028,
+      "median_rtf": 2359.9766903713935,
+      "mean_launch_cpu_ms": 2.6798500000000196,
+      "mean_launch_wall_ms": 3.3314312499442167
+    },
+    "command-loss": {
+      "assigned": 20,
+      "moved": 20,
+      "outcomes": {
+        "arrived": 0,
+        "no-launch": 0,
+        "protective stop": 20,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 0,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 513,
+          "n": 513,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "tree": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 513,
+          "n": 513,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        },
+        "guarded": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 513,
+          "n": 513,
+          "precision": null,
+          "recall": null,
+          "F1": null
+        }
+      },
+      "min_clearance_bound_m": 1.2078646187490432,
+      "max_position_error_m": 0.09905713990391904,
+      "peak_pitch_deg": 10.999642080427146,
+      "peak_roll_deg": 7.448167829329775,
+      "median_plan_ms": 0.7479584999146027,
+      "median_rtf": 2375.0357696823094,
+      "mean_launch_cpu_ms": 2.5527500000000116,
+      "mean_launch_wall_ms": 2.7858437499389765
+    },
+    "low-charge": {
+      "assigned": 20,
+      "moved": 20,
+      "outcomes": {
+        "arrived": 0,
+        "no-launch": 0,
+        "protective stop": 20,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 0,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 100,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2569,
+          "n": 2669,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "tree": {
+          "tp": 87,
+          "fp": 0,
+          "fn": 13,
+          "tn": 2569,
+          "n": 2669,
+          "precision": 1.0,
+          "recall": 0.87,
+          "F1": 0.93048128342246
+        },
+        "guarded": {
+          "tp": 100,
+          "fp": 27,
+          "fn": 0,
+          "tn": 2542,
+          "n": 2669,
+          "precision": 0.7874015748031497,
+          "recall": 1.0,
+          "F1": 0.8810572687224669
+        }
+      },
+      "min_clearance_bound_m": 1.1077635294343533,
+      "max_position_error_m": 0.26433489852449543,
+      "peak_pitch_deg": 12.771624410454804,
+      "peak_roll_deg": 13.123811422276782,
+      "median_plan_ms": 0.8099790002233931,
+      "median_rtf": 6645.4892784407475,
+      "mean_launch_cpu_ms": 5.253499999999997,
+      "mean_launch_wall_ms": 5.837262599970927
+    },
+    "slip": {
+      "assigned": 20,
+      "moved": 20,
+      "outcomes": {
+        "arrived": 20,
+        "no-launch": 0,
+        "protective stop": 0,
+        "deadline": 0,
+        "unsafe": 0
+      },
+      "refusals": {
+        "endpoint": 0,
+        "unreachable": 0
+      },
+      "collisions": 0,
+      "unstable_ticks": 0,
+      "slip": {
+        "fixed": {
+          "tp": 420,
+          "fp": 0,
+          "fn": 0,
+          "tn": 7986,
+          "n": 8406,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "tree": {
+          "tp": 399,
+          "fp": 0,
+          "fn": 21,
+          "tn": 7986,
+          "n": 8406,
+          "precision": 1.0,
+          "recall": 0.95,
+          "F1": 0.9743589743589743
+        },
+        "guarded": {
+          "tp": 417,
+          "fp": 56,
+          "fn": 3,
+          "tn": 7930,
+          "n": 8406,
+          "precision": 0.8816067653276956,
+          "recall": 0.9928571428571429,
+          "F1": 0.9339305711086227
+        }
+      },
+      "min_clearance_bound_m": 0.9757798793191894,
+      "max_position_error_m": 0.2615436946593821,
+      "peak_pitch_deg": 13.836810712304233,
+      "peak_roll_deg": 13.846034337418885,
+      "median_plan_ms": 0.866541999812398,
+      "median_rtf": 7345.8305052274045,
+      "mean_launch_cpu_ms": 14.052799999999976,
+      "mean_launch_wall_ms": 15.226833299993814
+    }
+  },
+  "deterministic_primary_sha256": "7c61b4861d9adc262cc22a5628bed46d9d677efcaf83f9fa43a97bab5a5030f0"
+}

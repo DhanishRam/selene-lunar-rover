@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>SELENE · Mission replay</title>
+  <link rel="stylesheet" href="viewer.css">
+  <script defer src="telemetry.js"></script>
+  <script defer src="viewer.js"></script>
+  <script defer src="viewer.check.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap mast">
+      <div class="brand">
+        <svg viewBox="0 0 48 42" width="46" height="42" aria-hidden="true">
+          <circle cx="24" cy="21" r="16" fill="currentColor"/>
+          <path fill="#f8f9f6" d="M6 25Q20 27 41 10L42 13Q21 31 6 28Z"/>
+          <ellipse cx="24" cy="21" rx="24" ry="5.5" transform="rotate(-24 24 21)" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <circle cx="41.7" cy="8.7" r="3.4" fill="#177373" stroke="#f8f9f6" stroke-width="1.3"/>
+        </svg>
+        <span>SELENE</span>
+      </div>
+      <h1>Mission replay</h1>
+      <span class="record"><span aria-hidden="true">●</span> Recorded simulation</span>
+      <button id="help" aria-haspopup="dialog"><span aria-hidden="true">?</span> Guide</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Enable JavaScript to play these local recordings.</noscript>
+    <p id="missing" hidden role="alert">No recordings found. Keep telemetry.js beside this page, or regenerate it with exportReplay4 in MATLAB.</p>
+    <div id="app" hidden>
+      <div class="toolbar">
+        <label class="choice">
+          <select id="mission" aria-label="Choose recording"></select>
+          <svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3 6 6 6 6-6"/></svg>
+        </label>
+        <span id="seed"></span>
+        <label class="switch"><input id="truth" type="checkbox"><span></span>Show truth</label>
+      </div>
+      <section class="console" aria-label="Recorded rover telemetry">
+        <div class="chart">
+          <canvas id="map" width="1140" height="760" role="img" aria-label="North-up elevation map with the rover's estimated position, heading and route"></canvas>
+          <div class="key">
+            <span><i class="estimate"></i>Estimate</span><span><i class="plan"></i>Plan</span>
+            <span><i class="scan"></i>Discovered</span><span><i class="blocked"></i>Blocked</span>
+            <span id="truthKey" hidden><i class="actual"></i>Truth</span>
+          </div>
+        </div>
+        <div class="transport">
+          <div class="buttons">
+            <button id="reset" aria-label="Return to launch" title="Return to launch (Home)">
+              <svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6"/></svg>
+            </button>
+            <button id="prev" aria-label="Previous event" title="Previous event">
+              <svg viewBox="0 0 24 24"><path d="M6 5v14m13-14L9 12l10 7Z"/></svg>
+            </button>
+            <button id="play" aria-label="Play" title="Play or pause (Space)">
+              <svg viewBox="0 0 24 24"><path class="play" d="M7 4v16l13-8Z"/><path class="pause" d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg>
+            </button>
+            <button id="next" aria-label="Next event" title="Next event">
+              <svg viewBox="0 0 24 24"><path d="M18 5v14M5 5l10 7-10 7Z"/></svg>
+            </button>
+          </div>
+          <div class="timeline">
+            <output id="clock" aria-live="off"></output>
+            <div class="rail">
+              <div id="marks" aria-hidden="true"></div>
+              <input id="scrub" type="range" aria-label="Elapsed mission time" min="0" step="1" value="0">
+            </div>
+            <span id="duration"></span>
+          </div>
+          <label class="choice rate">
+            <select id="speed" aria-label="Playback speed">
+              <option value="0.5">0.5×</option><option value="1">1×</option>
+              <option value="2" selected>2×</option><option value="4">4×</option><option value="8">8×</option>
+            </select>
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3 6 6 6 6-6"/></svg>
+          </label>
+        </div>
+        <aside>
+          <div class="state">
+            <div class="heading"><span class="lamp"></span><h2 id="mode"></h2></div>
+            <p id="reason"></p>
+          </div>
+          <div class="instruments">
+            <div class="battery">
+              <span>Battery</span><strong id="charge"></strong><span id="energy"></span>
+              <div class="gauge"><i id="fill"></i><i id="reserve"></i></div>
+            </div>
+            <dl>
+              <div><dt>Wheel speed</dt><dd id="velocity"></dd></div>
+              <div><dt>Power draw</dt><dd id="power"></dd></div>
+              <div><dt>Clearance</dt><dd id="gap"></dd></div>
+              <div><dt>Required margin</dt><dd id="margin"></dd></div>
+            </dl>
+            <div class="safety">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6c0 10 4 13 9 16 5-3 9-6 9-16Z"/></svg>
+              <span id="safe"></span>
+              <span id="slip" hidden>Slip alert</span>
+            </div>
+          </div>
+          <div class="log">
+            <div class="logTitle"><h3>Event log</h3><span id="count"></span></div>
+            <ol id="events" aria-label="Select an event to jump to it"></ol>
+          </div>
+        </aside>
+      </section>
+      <footer>
+        <span id="source"></span>
+        <span>Offline playback · No live connection</span>
+      </footer>
+    </div>
+  </main>
+  <dialog id="guide" aria-labelledby="guideTitle">
+    <form method="dialog"><button aria-label="Close guide">×</button></form>
+    <h2 id="guideTitle">Reading the replay</h2>
+    <p>Choose a mission, then play or drag the timeline. Select an event to inspect that instant. The arrows beside Play jump between events.</p>
+    <p><b>Map.</b> North is up. The shaded relief interpolates the surveyed elevations. Hatched cells are blocked. Orange cells appear only when the rover detects them. The rover symbol shows estimated heading and is enlarged for clarity.</p>
+    <p><b>Tracks.</b> The solid mint line follows the position estimate. The dashed line is the latest plan. It clears when a scan invalidates the route. Show truth adds the recorded physical path in gold.</p>
+    <p><b>Telemetry.</b> Wheel speed averages the two rim measurements. The battery tick marks the energy reserve. Clearance is the simulator’s swept gap to the nearest obstacle. The required margin is extra space beyond the rover and obstacle radii.</p>
+    <p><b>Shortcuts.</b> Space plays or pauses. Left and right step one sample. Home and End jump to launch and finish.</p>
+    <p>These recorded MATLAB simulations run locally. Playback does not send commands to a rover or recompute the mission.</p>
+  </dialog>
+</body>
+</html>

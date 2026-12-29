@@ -1,0 +1,46 @@
+name: SELENE 5 Jazzy verification
+on:
+  workflow_dispatch:
+  push:
+    paths: ['ros2_ws/**', 'tests/testRosReview5.py', 'documentation/evidence/v5/ros-drive.csv', 'portable/**', 'tools/physics5.py', 'tools/lunar.py', 'data/lunar/**', '.github/workflows/ros5.yml']
+  pull_request:
+    paths: ['ros2_ws/**', 'tests/testRosReview5.py', 'documentation/evidence/v5/ros-drive.csv', 'portable/**', 'tools/physics5.py', 'tools/lunar.py', 'data/lunar/**', '.github/workflows/ros5.yml']
+permissions:
+  contents: read
+jobs:
+  companion:
+    runs-on: ubuntu-24.04
+    container: ros:jazzy-ros-base
+    timeout-minutes: 35
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Prepare disposable Jazzy runner
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends python3-colcon-common-extensions python3-numpy \
+            ros-jazzy-nav2-msgs ros-jazzy-robot-state-publisher ros-jazzy-tf2-ros-py \
+            ros-jazzy-diagnostic-msgs ros-jazzy-ros2launch build-essential liburdfdom-tools
+      - name: Verify URDF and offline kernels
+        run: |
+          check_urdf ros2_ws/src/selene_ros/urdf/selene.urdf
+          python3 tests/testRosReview5.py -v
+          python3 ros2_ws/tests/offline.py
+      - name: Build C++ and Python nodes
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          cd ros2_ws
+          colcon build --event-handlers console_direct+
+      - name: Exercise running middleware
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          source ros2_ws/install/setup.bash
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            bash ros2_ws/tests/campaign.sh 5
+          else
+            bash ros2_ws/tests/campaign.sh 1
+          fi

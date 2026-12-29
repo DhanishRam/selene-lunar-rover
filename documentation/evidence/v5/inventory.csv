@@ -1,0 +1,13 @@
+products,features,installed,entitled
+MATLAB,MATLAB,1,1
+Simulink,SIMULINK,1,1
+Simscape,Simscape,1,1
+Simscape Multibody,SimMechanics,1,1
+Robotics System Toolbox,Robotics_System_Toolbox,1,1
+ROS Toolbox,ROS_Toolbox,1,1
+Navigation Toolbox,Navigation_Toolbox,1,1
+Mapping Toolbox,MAP_Toolbox,0,1
+Image Processing Toolbox,Image_Toolbox,0,1
+Statistics and Machine Learning Toolbox,Statistics_Toolbox,1,1
+Control System Toolbox,Control_Toolbox,1,1
+Parallel Computing Toolbox,Distrib_Computing_Toolbox,1,1

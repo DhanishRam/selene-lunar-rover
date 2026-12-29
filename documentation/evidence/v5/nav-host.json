@@ -1,0 +1,10 @@
+{
+  "wall_s": 19.877080959000068,
+  "cpu_s": 14.569686,
+  "peakRSS_bytes": 120651776,
+  "cpu_mean_cores": 0.7329892165782546,
+  "os": "Darwin",
+  "arch": "arm64",
+  "python": "3.13.5",
+  "numpy": "2.5.3"
+}
