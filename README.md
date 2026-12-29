@@ -4,7 +4,9 @@
 
 A six-wheel rover simulation that uses NASA lunar elevation data to decide **whether to launch, when to brake and how to replan**. MATLAB and Simulink run the vehicle models. A ROS 2 companion tests command handling, and a C++17 detector estimates wheel spin from sensor measurements.
 
-[**Watch the 60-second demo**](documentation/selene5-short.mp4) · [**Download the replay**](https://github.com/DhanishRam/selene-lunar-rover/releases/download/v5.0.0/SELENE-v5.0-replay.html) · [**Read the report**](documentation/SELENE5-report.pdf) · [Run the simulation](#run-the-simulation) · [Inspect the evidence](documentation/VERIFICATION5.md)
+[**Watch the 60-second demo**](documentation/selene5-short.mp4) · [**Try the replay without MATLAB**](https://github.com/DhanishRam/selene-lunar-rover/releases/download/v5.0.0/SELENE-v5.0-replay.html) · [**Read the report**](documentation/SELENE5-report.pdf) · [Run the simulation](#run-the-simulation) · [Inspect the evidence](documentation/VERIFICATION5.md)
+
+**First experiment** · Download the HTML replay and open it in a browser. Switch cameras during the turn to compare body motion with wheel travel. To test a launch decision in MATLAB, compare windows 13 and 1 [on the same ridge](#run-the-simulation).
 
 ![SELENE's six-wheel suspension crossing synthetic bumps, with measured simulated wheel loads, body roll and support margin at twice recorded speed](documentation/suspension.gif)
 
@@ -68,6 +70,10 @@ The original comparison changed the route and speed together. A second study var
 | Six-wheel mechanics | [Reduced solver](+v5/roverStep.m) · [Multibody model](models/v5/selene5LunarBench.slx) | [Braking and contact sensitivity](documentation/CONTACTSTUDY5.md) |
 | Communications | [ROS 2 workspace](ros2_ws/) · [Command guard](ros2_ws/src/selene_ros/include/guard.hpp) | [DDS and bag replay](documentation/ROS5.md) |
 | Wheel-spin detection | [Python training](tools/slipstudy5.py) · [C++ inference](portable/wheel_spin.hpp) | [Held-out predictions](documentation/evidence/v5/slipstudy-predictions.csv) |
+
+## Compare a route
+
+If you reproduce a different launch decision, [open an issue](https://github.com/DhanishRam/selene-lunar-rover/issues) with the region, window, scenario, MATLAB release and first point of disagreement. If you use the simulations in a robotics project or class, consider starring SELENE.
 
 **Scope and attribution.** SELENE is an AI-assisted educational simulation. The 1 m planning grid interpolates 5 m NASA GSFC LRO/LOLA data from Barker et al. Wheel-scale hazards, traction and sensor errors are simulated. No physical rover, regolith or flight validation is claimed. The project is independent of NASA.
 
